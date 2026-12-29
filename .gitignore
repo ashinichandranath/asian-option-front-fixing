@@ -1,0 +1,13 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Raw large grid archives
+asian_option_grids_plots_*/
+*.npz
+*.csv.gz

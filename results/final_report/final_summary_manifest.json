@@ -1,0 +1,158 @@
+{
+  "metadata": {
+    "title": "Master Research Consolidation Manifest (Milestone 19)",
+    "timestamp": "2026-11-02 16:00:32",
+    "project": "Asian Option Research (Milestone 19)",
+    "project_root": "C:\\Users\\chand\\OneDrive\\Desktop\\AsianOptionResearch",
+    "status": "VERIFIED_AND_AUDITED",
+    "audit_checks": {
+      "m15_summary_exists": true,
+      "m16_summary_exists": true,
+      "m17_summary_exists": true,
+      "m18_summary_exists": true,
+      "pde_boundary_put_exists": true,
+      "pde_boundary_call_exists": true,
+      "put_crit2_passed": true,
+      "call_crit2_passed": true,
+      "put_crit3_lsm_passed": true,
+      "call_crit3_lsm_passed": true,
+      "put_baseline_complete": true,
+      "call_baseline_complete": true,
+      "all_pilots_formula_check_passed": true
+    }
+  },
+  "source_artifacts": {
+    "spatial_refinement": {
+      "path": "results\\spatial_refinement\\spatial_refinement_summary.json",
+      "sha256": "c903e0710d35fdcc4f063a54e56b8467328afddae781821a1864694562c32954"
+    },
+    "handover_sensitivity": {
+      "path": "results\\handover_sensitivity\\handover_sensitivity_summary.json",
+      "sha256": "d39d2f90d532680b3732ff2974e2eaec3899ad50c06ec1275bb33062cc53afec"
+    },
+    "model_sensitivity": {
+      "path": "results\\model_sensitivity\\model_sensitivity_summary.json",
+      "sha256": "deb8567912d60c31c1a0ba5a1be2094d6cb518f353f40a912f595147c676aa53"
+    },
+    "simulation_validation": {
+      "path": "results\\simulation_validation\\master_simulation_summary.json",
+      "sha256": "fdbc84edf122e824ae4a739f8f1d869ddedfb61ec64c88bbf7cf7b608bcb8438"
+    },
+    "pde_boundary_put": {
+      "path": "results\\simulation_validation\\pde_boundary_put.json",
+      "sha256": "efb823ff5977e6f76225fe8927cf823163f092345a6431bfd397dfb8dd36e4c5"
+    },
+    "pde_boundary_call": {
+      "path": "results\\simulation_validation\\pde_boundary_call.json",
+      "sha256": "9ee2420daf7071d2197f47283e877a02c598867bbec81b42fe140d2a04c764df"
+    }
+  },
+  "generated_tables": [
+    {
+      "id": "Table 1",
+      "file": "table1_baseline_frontfixing_summary.csv",
+      "description": "Baseline front-fixing solver configuration and results."
+    },
+    {
+      "id": "Table 2 (PUT)",
+      "file": "table2_spatial_refinement_put.csv",
+      "description": "Front-fixing spatial refinement study for PUT with fixed handover data."
+    },
+    {
+      "id": "Table 2 (CALL)",
+      "file": "table2_spatial_refinement_call.csv",
+      "description": "Front-fixing spatial refinement study for CALL with fixed handover data."
+    },
+    {
+      "id": "Table 3 (PUT)",
+      "file": "table3_startup_sensitivity_put.csv",
+      "description": "Penalty startup and handover sensitivity (Cases A, B, C) for PUT."
+    },
+    {
+      "id": "Table 3 (CALL)",
+      "file": "table3_startup_sensitivity_call.csv",
+      "description": "Penalty startup and handover sensitivity (Cases A, B, C) for CALL."
+    },
+    {
+      "id": "Table 4 (PUT)",
+      "file": "table4_model_sensitivity_put.csv",
+      "description": "One-factor-at-a-time (OFAT) sensitivity study across 11 configurations for PUT."
+    },
+    {
+      "id": "Table 4 (CALL)",
+      "file": "table4_model_sensitivity_call.csv",
+      "description": "One-factor-at-a-time (OFAT) sensitivity study across 11 configurations for CALL."
+    },
+    {
+      "id": "Table 5",
+      "file": "table5_european_simulation_validation.csv",
+      "description": "European Monte Carlo pricing and complete geometric-control pilot statistics."
+    },
+    {
+      "id": "Table 6",
+      "file": "table6_american_simulation_validation.csv",
+      "description": "American Bermudan Monte Carlo pricing (LSM and Computed Boundary)."
+    },
+    {
+      "id": "Table 7",
+      "file": "table7_acceptance_criteria_evaluation.csv",
+      "description": "Section 9.3 Acceptance Criteria evaluation using pure observed numerical diagnostics."
+    }
+  ],
+  "generated_figures": [
+    {
+      "id": "Figure 1",
+      "png": "fig1_baseline_exercise_boundaries.png",
+      "pdf": "fig1_baseline_exercise_boundaries.pdf",
+      "caption": "Continuous baseline exercise boundaries for American Asian put and call options."
+    },
+    {
+      "id": "Figure 2",
+      "png": "fig2_frontfix_spatial_refinement.png",
+      "pdf": "fig2_frontfix_spatial_refinement.pdf",
+      "caption": "Option value and exercise boundary convergence under spatial refinement with fixed handover data."
+    },
+    {
+      "id": "Figure 3",
+      "png": "fig3_curvature_residuals.png",
+      "pdf": "fig3_curvature_residuals.pdf",
+      "caption": "Smooth-pasting curvature residuals comparing near-inception steepening with midlife behavior."
+    },
+    {
+      "id": "Figure 4",
+      "png": "fig4_sensitivity_handover_and_model.png",
+      "pdf": "fig4_sensitivity_handover_and_model.pdf",
+      "caption": "One-factor-at-a-time (OFAT) parameter sensitivity shifts relative to baseline. Cutoff configurations ($t_{\\min} = 0.0005, 0.002$) are compared at common valuation time $t/T = 0.002$ to isolate continuation differences from calendar-time shifts."
+    },
+    {
+      "id": "Figure 5",
+      "png": "fig5_european_mc_vs_pde_convergence.png",
+      "pdf": "fig5_european_mc_vs_pde_convergence.pdf",
+      "caption": "European Monte Carlo convergence across monitoring dates n vs. fixed-grid PDE benchmark."
+    },
+    {
+      "id": "Figure 6",
+      "png": "fig6_american_lsm_and_boundary_vs_pde.png",
+      "pdf": "fig6_american_lsm_and_boundary_vs_pde.pdf",
+      "caption": "American Bermudan Monte Carlo pricing (LSM and Computed Boundary) demonstrating the lower-bound property."
+    }
+  ],
+  "consolidated_benchmarks": {
+    "put": {
+      "baseline_american_pde_u1_tmin": 0.09062529640183263,
+      "baseline_american_boundary_B_tmin": 1.091536146426344,
+      "european_refined_pde_price": 0.056259812765558095,
+      "european_cv_mc_price_2000": 0.056271458237737125,
+      "american_lsm_price_200": 0.0898595949798762,
+      "american_bnd_price_200": 0.08902758284064254
+    },
+    "call": {
+      "baseline_american_pde_u1_tmin": 0.10658821892720372,
+      "baseline_american_boundary_B_tmin": 0.8928374031069165,
+      "european_refined_pde_price": 0.08084820124670056,
+      "european_cv_mc_price_2000": 0.08086033408034593,
+      "american_lsm_price_200": 0.1063652788592979,
+      "american_bnd_price_200": 0.10555059418335168
+    }
+  }
+}
